@@ -1,0 +1,3 @@
+# Myelinated axon model for afferent and efferent axons, adapted from [Sundt 2015](https://senselab.med.yale.edu/ModelDB/ShowModel?model=187473)
+
+The axon model was derived from the peripheral axon segment model and did not contain KCNQ or Ca2+-dependent K+ channels. All channel kinetics were adjusted using Q10 factors to simulate body temperature. The unmyelinated axon model did not contain detailed representations of the axon ultrastructure and was modelled as a multi-segment single-cable model (20 µm per segment).

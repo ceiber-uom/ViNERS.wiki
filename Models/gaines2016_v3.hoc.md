@@ -1,0 +1,8 @@
+# Myelinated axon model for afferent and efferent axons, adapted from [Gaines 2016](https://senselab.med.yale.edu/ModelDB/ShowModel?model=243841)
+
+Visceral myelinated axons can have smaller diameters than somatic myelinated axons, outside the range for the ultrastructural relationships presented in ([McIntyre et al., 2002](https://doi.org/10.1152/jn.00353.2001)). The published interpolations ([McIntyre et al., 2002](https://doi.org/10.1152/jn.00353.2001)) fail to extrapolate to these small myelinated axon diameters. To model the distribution of fiber diameters and g-ratios measured for myelinated axons in the pelvic nerve, we related the axon diameter and compartment length at each of the node of Ranvier (NODE), paranode (MYSA), juxtaparanode (FLUT) and stereotypical internode (STIN). 
+
+This figure shows the relationships between fiber diameter and the other ultrastructural parameters. Inner (axon) diameters at each of the MYSA, FLUT, and STIN were scaled to match the observed distribution of myelinated pelvic nerve axon g-ratios. The fit procedure produced negative estimates for STIN length and number of myelin lamellae at small axon diameters, and so saturating hyperbolic equations were fit for these variables. Equations were fit to the relevant data in  ([McIntyre et al., 2002](https://doi.org/10.1152/jn.00353.2001)). With the exception of the relative length of the FLUT within the internode, these equations closely matched the extrapolated small-diameter fibers presented in ([Pelot et al., 2019](https://doi.org/10.1088/1741-2552/aaeb0c)). 
+
+![Figure_4_ultrastructure](uploads/756d5e8896ef3edaf8dfbed2707aabf8/Figure_4_ultrastructure.png)
+

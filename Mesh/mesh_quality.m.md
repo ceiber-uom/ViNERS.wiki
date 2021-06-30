@@ -1,0 +1,2 @@
+
+This is essentially a wrapper to [calc_mesh_quality.m](http://eidors3d.sourceforge.net/doc/eidors/meshing/calc_mesh_quality.html) which displays a summary of some of the metrics reviewed by [Joe and Liu (1994)](https://doi.org/10.1007/BF01955874). 

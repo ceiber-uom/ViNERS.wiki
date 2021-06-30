@@ -1,0 +1,1 @@
+This is a modified version of EIDOR's built-in [gmsh_read_mesh](http://eidors3d.sourceforge.net/doc/eidors/meshing/gmsh/gmsh_read_mesh.html) by James Snyder. 
