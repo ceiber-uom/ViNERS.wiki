@@ -41,6 +41,7 @@ where VE_field is the output of [tools.load_Ve_field](../Tools/load_Ve_field.m).
 - `-r-vector` : return result as a vector not a struct 
 
 ## Operational notes:
+
 On Windows, if NEURON runs into an error it will stop and wait for user input. With models.axon_model, this manifests as the program hanging. Thus, if [models.membrane_currents](membrane_currents.m) or [models.axon_thresholds](axon_thresholds.m) is just sitting there doing nothing for a very long time (more than a few minutes elapse between pressing 'run' and the appearance of the first `[002] Spike at: 0.11 uA` or similar), try cancelling (ctrl-C) and running 
 `models.membrane_currents('-debug','-no-parallel')`. This will show the  NEURON console in a duplicate process, allowing you to see what error has occurred. The most common source of error is due to `nrnmech.dll` was not correctly copied from `~/source/nrnmech/`. This will be the case if the console window is showing you something like: 
 ```
@@ -65,4 +66,14 @@ Doing internal threshold
 Writing file C:/Users/ceiber/AppData/Local/Temp/pn-mdl-6244//NEURON_vm0.dat
 Changed dt
 ```
-% model version 0.4 Calvin Eiber 03-Jun-2020
+
+Another error I experienced recently (which was diagnosed using `models.membrane_currents(opts,'-debug','-no-parallel')` 
+
+```
+Can't load NEURON resources from /cygdrive/C/nrn/lib/nrn.def\[aults\] 1 
+Reading stimulus files
+begin model setup 
+C:/nrn/bin/nrniv.exe: Couldn't find: noload.hoc in C:\\Users\\ceiber\\AppData\\Local\\Temp\\pn-mdl-3948/nrn-00.hoc near line 37 load_file("noload.hoc")
+```
+
+This was a NEURON installation issue with NEURON 8.0, uninstalling and reinstalling NEURON with the default settings fixed the issue. 
