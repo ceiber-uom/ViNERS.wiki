@@ -73,7 +73,8 @@ Another error I experienced recently (which was diagnosed using `models.membrane
 Can't load NEURON resources from /cygdrive/C/nrn/lib/nrn.def\[aults\] 1 
 Reading stimulus files
 begin model setup 
-C:/nrn/bin/nrniv.exe: Couldn't find: noload.hoc in C:\\Users\\ceiber\\AppData\\Local\\Temp\\pn-mdl-3948/nrn-00.hoc near line 37 load_file("noload.hoc")
+C:/nrn/bin/nrniv.exe: Couldn't find: noload.hoc 
+in C:\\Users\\ceiber\\AppData\\Local\\Temp\\pn-mdl-3948/nrn-00.hoc near line 37 load_file("noload.hoc")
 ```
 
 This was a NEURON installation issue with NEURON 8.0, uninstalling and reinstalling NEURON with the default settings fixed the issue. 
