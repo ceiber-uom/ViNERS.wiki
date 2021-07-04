@@ -29,13 +29,20 @@ The output of `models.nerve_anatomy` is saved to `~\eidors\`[sensitivity.mat](..
 - `-stimulus`: compute the electrode-tissue relationship for (bipolar, unless `-mono` set) electrical stimuli (if not set, this code computes recording sensitivity - NOTE this was revised to by default )
 
 
-## See also: 
-[Reciprocity Theorem](https://en.wikipedia.org/wiki/Reciprocity_(electromagnetism)#Reciprocity_for_electrical_networks)
-
-[+mesh](Mesh/Overview)
-
-## Graphical output:
+## Output:
 
 ![models_nerve_anatomy_output](uploads/76df52df1dff66910d8238813dfa6c2f/models_nerve_anatomy_output.png)
 
 To regenerate this graph, call `plots.view_sensitivity('-3d')`. See [plots.view_sensitivity](../Plots/view_sensitivity.m) for more options for visualising the output of `models.nerve_anatomy`. 
+
+The output of `models.nerve_anatomy` is saved to `~\eidors\`[sensitivity.mat](../Data/eidors_sensitivity.mat) and `~\eidors\`[stimulus.mat](../Data/eidors_stimulus.mat). 
+
+
+
+## See also: 
+- Mesh generation package: [+mesh](Mesh/Overview)
+- [Reciprocity Theorem](https://en.wikipedia.org/wiki/Reciprocity_(electromagnetism)#Reciprocity_for_electrical_networks)
+
+## Operational Notes:
+
+-bugs 
