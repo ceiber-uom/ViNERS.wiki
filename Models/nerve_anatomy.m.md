@@ -69,18 +69,3 @@ Error in mesh.gmsh_read_mesh (line 43)
 Error in mesh.make_gmsh_thinLayer (line 26)
 [~,nodes,~,object] = mesh.gmsh_read_mesh(filename,true); % <<<< EIDORS call
 ```
-
-
-
-It looks like GMSH was successful (no errors) but that the FEM failed to import from the GMSH .msh file into matlab. 
-This can happen sometimes if the meshed geometry is clipping through the electrode, but that shouldn’t be the case as I was able to mesh and load the example geometry on a different (clean) computer with the same EIDORS and GMSH version. 
-
-It appears that by default my freshly installed Gmsh tries to export the mesh in MSH version 2.2 binary format, but ViNERS seems to be compatible with ASCII version 4.1. Gmsh itself can open either format without a problem. After some digging, I have tried adding 
-
-
-If the input 
-
-It looks like GMSH was successful (no errors) but that the FEM failed to import from the GMSH .msh file into matlab. 
-This can happen sometimes if the meshed geometry is clipping through the electrode, but that shouldn’t be the case as I was able to mesh and load the example geometry on a different (clean) computer with the same EIDORS and GMSH version. 
- 
-
