@@ -38,11 +38,49 @@ To regenerate this graph, call `plots.view_sensitivity('-3d')`. See [plots.view_
 The output of `models.nerve_anatomy` is saved to `~\eidors\`[sensitivity.mat](../Data/eidors_sensitivity.mat) and `~\eidors\`[stimulus.mat](../Data/eidors_stimulus.mat). 
 
 
-
 ## See also: 
 - Mesh generation package: [+mesh](Mesh/Overview)
 - [Reciprocity Theorem](https://en.wikipedia.org/wiki/Reciprocity_(electromagnetism)#Reciprocity_for_electrical_networks)
 
 ## Operational Notes:
 
--bugs 
+The output of the [GMSH](https://gmsh.info/) meshing process is displayed in the MATLAB console (and can be saved to a log file using [diary](https://au.mathworks.com/help/matlab/ref/diary.html). If there are errors in mesh generation inside of GMSH, it may be the case that your fascicles are too close together, overlapping, overlapping with the electrode carrier, or otherwise not where they are supposed to be. You might also have mesh size issues. For straight fascicles, visualising the input pattern using [plots.preview_fascicles](../Plots/preview_fascicles.m) can help debug these issues. Opening the `.geo` file directly in GMSH can help diagnose more complicated cases:
+```matlab
+
+gmsh_cmd = tools.configuration('gmsh');
+geo_file = tools.file('get',tools.cache('path','*.geo'));
+
+system([ gmsh_cmd ' "' geo_file '"' ]) % start GMSH (interactive), open file
+% or winopen( geo_file ) on PC
+
+```
+ViNERS is compatible with ASCII version 4.1. GMSH `.msh` files. If GMSH exits successfully (without errors) but EIDORS fails to import the gmsh `.msh` file, you may need to change the default mesh export settings of GMSH. An example of an error needing this fix: 
+
+```
+Reading "C:\Users\Awesome-Tester\AppData\Local\Temp\pn-mdl-17468\nerve+array.msh" ...
+Index exceeds the number of array elements (1).
+
+Error in mesh.gmsh_read_mesh>parse_msh_nodes (line 154)
+node.xyz = zeros(n_obj(2),3);
+
+Error in mesh.gmsh_read_mesh (line 43)
+    case '$Nodes',         nodes    = parse_msh_nodes( fid );
+
+Error in mesh.make_gmsh_thinLayer (line 26)
+[~,nodes,~,object] = mesh.gmsh_read_mesh(filename,true); % <<<< EIDORS call
+```
+
+
+
+It looks like GMSH was successful (no errors) but that the FEM failed to import from the GMSH .msh file into matlab. 
+This can happen sometimes if the meshed geometry is clipping through the electrode, but that shouldn’t be the case as I was able to mesh and load the example geometry on a different (clean) computer with the same EIDORS and GMSH version. 
+
+It appears that by default my freshly installed Gmsh tries to export the mesh in MSH version 2.2 binary format, but ViNERS seems to be compatible with ASCII version 4.1. Gmsh itself can open either format without a problem. After some digging, I have tried adding 
+
+
+If the input 
+
+It looks like GMSH was successful (no errors) but that the FEM failed to import from the GMSH .msh file into matlab. 
+This can happen sometimes if the meshed geometry is clipping through the electrode, but that shouldn’t be the case as I was able to mesh and load the example geometry on a different (clean) computer with the same EIDORS and GMSH version. 
+ 
+
