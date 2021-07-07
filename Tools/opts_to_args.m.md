@@ -32,4 +32,6 @@ models.axon_sfap( options, '-axons', axons_file )
 % This will also work with cell argument syntax
 ```
 
-If an argument is supplied in multiple places, the options structure will usually take precedence. 
+If an argument is supplied in multiple places, the commandline input will take precedence over the options structure unless the flag `--s2a-first` is an input argument. 
+
+NOTE: an options structure field of the form `options.field = true` will get translated to an input argument of `'-field'` (no `value`), and an options structure field of the form `options.field = false` will skipped entirely.
