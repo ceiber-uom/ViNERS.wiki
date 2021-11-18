@@ -22,7 +22,7 @@ plots.inner_product( [eidors_file], [axons_file], [model], ... )
 
 ## Additional options: 
 
-- `-field {cell array of ScatteredInterpolant}` : use a modified set of sensitivity functions, should match `nE`
+- `-field {cell array of ScatteredInterpolant}` : use a modified set of sensitivity functions
 - `-nX [n]` size of the grid of axon potentials to simulate. Grid is centered on fascicle cross-section and is n-by-n (ignoring axons falling outside the fascicle)
 - `-axon-t` set 3D axon trajectories (not yet implemented, may interfere with -axons?)
 - `-delta-xy [x y]` displace axons by specified amount (in µm)
