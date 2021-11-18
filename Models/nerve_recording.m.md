@@ -1,4 +1,3 @@
-
 # [models.nerve_recording](https://gitlab.unimelb.edu.au/lab-keast-osborne-release/ViNERS/-/blob/master/+models/nerve_recording.m)
 
 models.nerve_recording computes simulated electroneurogram (ENG) recordings for a given axon population, nerve anatomy, neural interface configuration, and pattern of population activity. 
@@ -52,5 +51,7 @@ models.nerve_recording is part of package [+models](models/Overview)
 
 
 
-## Visualisations ??? 
+## Visualisations
 
+- [plots.view_spectra](plots/view_spectra.m)
+- [plots.view_wave_raster](plots/view_wave_raster.m)
