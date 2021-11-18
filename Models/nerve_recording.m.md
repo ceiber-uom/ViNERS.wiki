@@ -53,5 +53,5 @@ models.nerve_recording is part of package [+models](models/Overview)
 
 ## Visualisations
 
-- [plots.view_spectra](plots/view_spectra.m)
-- [plots.view_wave_raster](plots/view_wave_raster.m)
+- [plots.view_spectra](../plots/view_spectra.m)
+- [plots.view_wave_raster](../plots/view_wave_raster.m)
