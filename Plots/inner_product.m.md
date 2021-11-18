@@ -17,7 +17,7 @@ plots.inner_product( [eidors_file], [axons_file], [model], ... )
 - `-currents [folder]` : specify root folder for membrane currents (generated using [models.membrane_currents](membrane_currents.m)), defaults to the folder `X` corresponding to `axons (X).mat`
 - `-model [model]` : axon model (one of `'Gaines'`, `'MRG'`, `'Sundt'`, or '`Tigerholm'`) - strictly speaking the `-model` indicator is not necessary, but allows you to extend ViNERS with other axon models. 
 - `-fascicle [#]` : which fascicle to compute SFAPs and visualise? `--f` is a synonym.
-- `-elec [list]` set electrodes to display (default: sequential bipolar pairs), n_electrodes x 1 or n_channels x 2 list of electrodes. Synonyms: `-pair`, `-
+- `-elec [list]` set electrodes to display (default: sequential bipolar pairs), n_electrodes x 1 or n_channels x 2 list of electrodes. Synonyms: `-pair`, `-chan`
 - `-axon [#]` : which axon model should be used to compute SFAPs? By default, the median axon model is used.
 
 ## Additional options: 
