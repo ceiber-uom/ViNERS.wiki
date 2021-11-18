@@ -17,6 +17,9 @@ The mm and the nA cancel to yield µV, so no further conversion is necessary.
 models.nerve_recording is part of package [+models](models/Overview)
 
 ## Core Syntax: 
+```matlab
+models.nerve_recording( [sensitivity_file], [axons_file], ... )
+```
 - `-file 'sensitivity*.mat'` : specify spatial sensitivity function (generated using [models.nerve_anatomy](nerve_anatomy.m))
 - `-axons 'axons*.mat'` : specify axon population for SFAP calculation, defaults to newest axons file in `axons~/`
 - `-currents [folder]` : specify root folder for membrane currents (generated using [models.membrane_currents](membrane_currents.m)), defaults to the folder `X` corresponding to `axons (X).mat`
@@ -52,6 +55,6 @@ models.nerve_recording is part of package [+models](models/Overview)
 
 
 ## Visualisations
-
-- [plots.view_spectra](../plots/view_spectra.m)
+- [plots.preview_wave](../plots/preview_wave.m)
 - [plots.view_wave_raster](../plots/view_wave_raster.m)
+- [plots.view_spectra](../plots/view_spectra.m)
