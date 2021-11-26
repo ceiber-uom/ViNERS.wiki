@@ -1,4 +1,3 @@
-
 [ViNERS Home](Home)
 
 [Installation](Installation)
@@ -14,6 +13,8 @@
 [Data Files](Files)
 
 [Example Script](Example)
+
+[Common Issues](Common-Issues)
 
 ---
 
