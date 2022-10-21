@@ -15,7 +15,3 @@
 [Example Script](Example)
 
 [Common Issues](Common-Issues)
-
----
-
-[View all pages](https://gitlab.unimelb.edu.au/lab-keast-osborne/sparc/ViNERS/-/wikis/pages)
