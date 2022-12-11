@@ -2,7 +2,7 @@
 
 models.nerve_recording computes simulated electroneurogram (ENG) recordings for a given axon population, nerve anatomy, neural interface configuration, and pattern of population activity. 
 
-models.nerve_recording requires an input population (generated using [models.axon_population](axon_population.m), a sensitivity field (generated using [models.nerve_anatomy](nerve_anatomy.m)) and membrane current profiles (generated using [models.membrane_currents](membrane_currents.m). models.nerve_recording is structurally similar to [models.axon_sfap](axon_sfap.m), [models.ECAP_recording](ecap_recording.m), and [plots.inner_product](../Plots/inner_product.m). 
+models.nerve_recording requires an input population (generated using [models.axon_population](axon_population.m)), a sensitivity field (generated using [models.nerve_anatomy](nerve_anatomy.m)) and membrane current profiles (generated using [models.membrane_currents](membrane_currents.m). models.nerve_recording is structurally similar to [models.axon_sfap](axon_sfap.m), [models.ECAP_recording](ecap_recording.m), and [plots.inner_product](../Plots/inner_product.m). 
 
 In addition to `'name', value` syntax, models.nerve_recording accepts an options structure; the fields of `options.recording` are treated as additional input arguments (see [tools.opts_to_args](../Tools/opts_to_args.m)). 
 
